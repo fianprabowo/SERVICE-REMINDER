@@ -1,0 +1,19 @@
+.github/workflows/supabase-keepalive.yml
+  s_055c1f588dda75::t_9c875843c8cd9c 17,19-21,32
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.6.11",
+  "base_commit_sha": "69cb70eddc424829018063adbfa1e3269a1e8ebd",
+  "prompts": {},
+  "sessions": {
+    "s_055c1f588dda75": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "245bb912-42e9-4525-99d0-81157d96bd79",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Alfian Prabowo <alfian.prabowo@tiket.com>"
+    }
+  }
+}
